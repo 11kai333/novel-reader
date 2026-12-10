@@ -1,0 +1,22 @@
+# User content and downloaded reading materials
+*.txt
+*.epub
+*.mobi
+*.azw
+*.azw3
+*.pdf
+*.7z
+*.zip
+*.rar
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local reader state / logs
+state.json
+*.log
